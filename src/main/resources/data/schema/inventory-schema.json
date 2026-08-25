@@ -1,0 +1,12 @@
+{
+  "title": "Inventory Schema",
+  "description": "Schema for inventory products.",
+  "type": "object",
+  "properties": {
+    "id": {"type": "string"},
+    "name": {"type": "string"},
+    "price": {"type": "number"},
+    "stock": {"type": "integer"},
+    "category": {"type": "string"}
+  }
+}
